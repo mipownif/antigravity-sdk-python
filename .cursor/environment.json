@@ -1,5 +1,5 @@
 {
   "name": "Google Antigravity SDK (Python)",
   "user": "ubuntu",
-  "install": "./.cursor/install.sh"
+  "install": "bash /agent/repos/antigravity-sdk-python/.cursor/install.sh"
 }
